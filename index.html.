@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="refresh" content="0; url=Moonlit%20Memories.html" />
+  <link rel="canonical" href="Moonlit%20Memories.html" />
+  <title>Redirecting...</title>
+</head>
+<body>
+  <p>Redirecting to <a href="Moonlit%20Memories.html">Moonlit Memories</a>...</p>
+  <script>
+    window.location.replace("Moonlit%20Memories.html");
+  </script>
+</body>
+</html>
